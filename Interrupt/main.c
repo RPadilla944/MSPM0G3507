@@ -14,7 +14,7 @@ int main(void)
     GPIOA->DOE31_0 |= (1 << 8);                   // set doe register to enable peripheral (1 means using mode 1 or GPIO)
 
     //BUTTON PA18
-    IOMUX->SECCFG.PINCM[39] =(1 << 16) | (1 << 0); // PA22 PULLDOWN 
+    IOMUX->SECCFG.PINCM[39] =(1 << 16) | (1 << 0); // PULLDOWN 
 
   // INTERRUPT
   GPIOA->POLARITY31_16 = (1<<4); // rising
