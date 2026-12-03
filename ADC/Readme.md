@@ -1,5 +1,5 @@
 [View the PDF Document](./ADC/MSPM0_ADC.pdf)
-![Page 1](images/Screenshot From 2026-12-02 17-48-10.png)
+![Page 1]([images/Screenshot From 2026-12-02 17-48-10.png](https://github.com/RPadilla944/MSPM0G3507/blob/main/ADC/Screenshot%20From%202026-12-02%2017-48-10.png))
 ![Page 2](./MSPM0G3507/ADC/images/Screenshot From 2026-12-02 17-48-37.png)
 ![Page 1](./MSPM0G3507/ADC/images/Screenshot From 2026-12-02 17-48-50.png)
 ![Page 2](./MSPM0G3507/ADC/images/creenshot From 2026-12-02 17-49-06.png)
