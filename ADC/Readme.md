@@ -1,2 +1,5 @@
 [View the PDF Document](./ADC/MSPM0_ADC.pdf)
-<object data="./ADC/MSPM0_ADC.pdf" width="100%" height="800" type="application/pdf"></object>
+![Page 1](./images/Screenshot From 2026-12-02 17-48-10.png)
+![Page 2](./images/Screenshot From 2026-12-02 17-48-37.png)
+![Page 1](./images/Screenshot From 2026-12-02 17-48-50.png)
+![Page 2](./images/creenshot From 2026-12-02 17-49-06.png)
