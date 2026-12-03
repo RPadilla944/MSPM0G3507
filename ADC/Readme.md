@@ -1,1 +1,1 @@
-[View PDF](MSPM0_ADC.pdf)
+[View PDF](ADC/MSPM0_ADC.pdf)
