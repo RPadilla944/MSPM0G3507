@@ -1,1 +1,1 @@
-[View Project Documentation](MSPM0_ADC.pdf)
+[View PDF](MSPM0_ADC.pdf)
