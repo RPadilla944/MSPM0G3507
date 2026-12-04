@@ -1,1 +1,1 @@
-![](https://github.com/RPadilla944/MSPM0G3507/blob/main/GPIO/Screenshot%202025-05-26%20155421.png)
+![Image](https://github.com/RPadilla944/MSPM0G3507/blob/main/ADC/Screenshot%20From%202026-12-02%2015-30-19.png)
