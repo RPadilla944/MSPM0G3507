@@ -21,7 +21,7 @@ int main (void)
   ADC0->ULLMEM.CPU_INT.ICLR = (1 << 24);                            // clear bit 24
   ADC0->ULLMEM.CPU_INT.IMASK = (1 << 8);                            // Enable MEM0 interrupt  
 
-  NVIC->IP[1] = (NVIC->IP[1]&~(3 << 6))|(2 << 6);                   // set priority (bits 15,14) IRQ 4
+  NVIC->IP[0] = (NVIC->IP[0]&~(3 << 6))|(2 << 6);                   // set priority (bits 15,14) IRQ 4
   NVIC->ISER[0] = 1 << 4;                                           // ADC0 interrupt
 
   __enable_irq();
