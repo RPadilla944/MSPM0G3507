@@ -14,7 +14,7 @@ int main(void)
     GPIOB->DOE31_0 |= (1 << 20);  // Set as output
 
 //Button PB12
-    IOMUX->SECCFG.PINCM[28] = (5 << 16) | (1 << 7)  |  (1 << 0); // Pulldown, enable, set
+    IOMUX->SECCFG.PINCM[28] = (1 << 16) |  (1 << 0); // Pulldown, enable, set
 
     while (1)
     {
