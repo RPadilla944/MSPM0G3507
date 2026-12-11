@@ -2,7 +2,7 @@
 #include "ti/driverlib/m0p/dl_core.h"
 #include "ti_msp_dl_config.h"
 #include "stdint.h"
-#include "lcdlib/LCDM0.h"
+#include "LCDM0.h"
 /*
 Basic code for the 16x2 Liquid crystal display, you need to include/create the "lcdlib" folder in the project and add both LCDM0.c and LCDM0.h files. 
 You do not need to initialize GPIOB pins, theyre already setup in the LCDM0.c file.
