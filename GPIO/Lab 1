@@ -1,1 +1,40 @@
+Create and design two push buttons (GPIOB) that will turn on 4 LEDS (GPIOA)
 
+Button 1 : LEDS turn on in a row one by one    (On, Off, Off , Off) ,  (Off, On, Off, Off).....
+Button 2: LEDS turn on from the ends then towards the center (On, Off, Off, ON ) , (Off, On, On , Off)...
+
+Youre able to set GPIOA and GPIOB
+
+#include "ti/devices/msp/m0p/mspm0g350x.h"
+#include "ti/driverlib/dl_common.h"
+#include "stdio.h"
+
+int main(void)
+{
+    // Set GPIO
+    GPIOx->GPRCM.RSTCTL = ...................
+    GPIOx->GPRCM.PWREN = .......................
+    GPIOx->GPRCM.RSTCTL = ...................
+    GPIOx->GPRCM.PWREN = .......................
+    DL_Common_delayCycles(24);
+
+    // LED's
+    IOMUX->SECCFG.PINCM[#] = .........................
+    GPIOx->DOE31_0 |= (1 << #);
+    IOMUX->SECCFG.PINCM[#] = .........................
+    GPIOx->DOE31_0 |= (1 << #);
+    IOMUX->SECCFG.PINCM[#] = .........................
+    GPIOx->DOE31_0 |= (1 << #);
+    IOMUX->SECCFG.PINCM[#] = .........................
+    GPIOx->DOE31_0 |= (1 << #);
+
+    // Buttons - Pull-Down or Pull-Up
+    IOMUX->SECCFG.PINCM[#] = (1 << 18)...............................
+    IOMUX->SECCFG.PINCM[#] = (1 << 18)...............................
+
+    while (1)
+    {
+        
+    }
+    DL_Common_delayCycles(300000);
+}
