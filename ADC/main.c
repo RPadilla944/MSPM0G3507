@@ -9,7 +9,7 @@ int main (void)
  
   ADC0->ULLMEM.GPRCM.RSTCTL = (0xB1 << 24) | ((1 << 1) | (1 << 0)); // reset ADC0 pins, enable, set
   ADC0->ULLMEM.GPRCM.PWREN = (0x26 << 24) | (1 << 0);               // activate ADC0 pins
-  DL_Common_delayCycles(40000000);                          // 1/2 sec delay
+  DL_Common_delayCycles(30000000);                          // 1 sec delay
 
   ADC0->ULLMEM.GPRCM.CLKCFG = (0xA9 << 24) | (0x0 << 0);            // ULPCLK 0xA9 (bits 31–24)
   ADC0->ULLMEM.CLKFREQ = 7;                                         // 40-48 MHz
@@ -22,7 +22,7 @@ int main (void)
   ADC0->ULLMEM.CPU_INT.IMASK = (1 << 8);                            // Enable MEM0 interrupt  
 
   NVIC->IP[0] = (NVIC->IP[0]&~(3 << 6))|(2 << 6);                   // set priority (bits 15,14) IRQ 4
-  NVIC->ISER[0] = 1 << 4;                                           // ADC0 interrupt
+  NVIC->ISER[0] = (1 << 4);                                           // ADC0 interrupt
 
   __enable_irq();
 
