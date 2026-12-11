@@ -1,7 +1,7 @@
 #include "ti/devices/msp/m0p/mspm0g350x.h"
 #include "ti/driverlib/m0p/dl_core.h"
 #include "ti_msp_dl_config.h"
-#include "lcdlib/LCDM0.h"
+#include "LCDM0.h"
 #include "stdint.h"
 #include "math.h"
 
