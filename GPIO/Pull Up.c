@@ -13,7 +13,7 @@ int main(void)
     IOMUX->SECCFG.PINCM[47] = (1 << 7) | (1 << 0);
     GPIOB->DOE31_0 |= (1 << 20);
     
-    // Button PB12 - Pull-down
+    // Button PB12 - Pull-Up
     IOMUX->SECCFG.PINCM[28] = (1 << 18) | (1 << 17) | (1 << 7) | (1 << 0);
 
     while (1)
