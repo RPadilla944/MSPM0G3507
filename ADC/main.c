@@ -4,12 +4,18 @@
 #include "ti_msp_dl_config.h"
 #include "stdio.h"
 int count=1;
+uint32_t adcRaw;
+void ADC_Read()
+{
+    printf("counter = %d\n", count);
+    count++;
+}
 int main (void)
 {
  
   ADC0->ULLMEM.GPRCM.RSTCTL = (0xB1 << 24) | ((1 << 1) | (1 << 0)); // reset ADC0 pins, enable, set
   ADC0->ULLMEM.GPRCM.PWREN = (0x26 << 24) | (1 << 0);               // activate ADC0 pins
-  DL_Common_delayCycles(30000000);                          // 1 sec delay
+  DL_Common_delayCycles(30000000);                          
 
   ADC0->ULLMEM.GPRCM.CLKCFG = (0xA9 << 24) | (0x0 << 0);            // ULPCLK 0xA9 (bits 31–24)
   ADC0->ULLMEM.CLKFREQ = 7;                                         // 40-48 MHz
@@ -26,10 +32,13 @@ int main (void)
 
   __enable_irq();
 
-  while(1)
-  {
   ADC0->ULLMEM.CTL0 |= 1;                   //  enable conversions
   ADC0->ULLMEM.CTL1 |= (1 << 8);            //  start ADC
+
+  while(1)
+  {
+      ADC0->ULLMEM.CTL0 |= 1;                   //  enable conversions
+      ADC0->ULLMEM.CTL1 |= (1 << 8);            //  start ADC
 
   }
     
@@ -39,8 +48,7 @@ void ADC0_IRQHandler(void)
 uint32_t adcRaw= ADC0->ULLMEM.MEMRES[0];
   if(adcRaw>1000)
   {  
-    printf("counter = %d\n", count);
-    count++;
+     ADC_Read();
   }
     ADC0->ULLMEM.CPU_INT.ICLR = (1 << 8);
 }
