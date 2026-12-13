@@ -32,9 +32,6 @@ int main (void)
 
   __enable_irq();
 
-  ADC0->ULLMEM.CTL0 |= 1;                   //  enable conversions
-  ADC0->ULLMEM.CTL1 |= (1 << 8);            //  start ADC
-
   while(1)
   {
       ADC0->ULLMEM.CTL0 |= 1;                   //  enable conversions
