@@ -45,7 +45,7 @@ int main (void)
 }
 void ADC0_IRQHandler(void) 
 {
-uint32_t adcRaw= ADC0->ULLMEM.MEMRES[0];
+adcRaw= ADC0->ULLMEM.MEMRES[0];
   if(adcRaw>1000)
   {  
      ADC_Read();
