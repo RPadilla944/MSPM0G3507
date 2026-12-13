@@ -1,7 +1,12 @@
 #include "ti/devices/msp/m0p/mspm0g350x.h"
 #include "ti/driverlib/dl_common.h" // For DL_Common_delayCycles function
 #include "stdio.h"
-
+void Interrupt_light()
+{
+    GPIOA->DOUT31_0 &= ~(1 << 8); // LED OFF
+    printf("paused\n");
+    DL_Common_delayCycles(40000000); 
+}
 int main(void)
 { 
     // Set GPIOA
@@ -43,11 +48,8 @@ void GROUP1_IRQHandler(void)
 { 
 if (GPIOB->CPU_INT.IIDX==17) 
 {
-    GPIOA->DOUT31_0 &= ~(1 << 8); // LED OFF
-    printf("paused\n");
-    DL_Common_delayCycles(40000000); 
+    Interrupt_light();
     GPIOB->CPU_INT.ICLR = (1<<16); // clear interrupt flag
-
 }
   
 }
