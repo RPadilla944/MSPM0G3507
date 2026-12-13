@@ -50,7 +50,7 @@ adcRaw= ADC0->ULLMEM.MEMRES[0];
   {  
      ADC_Read();
   }
-    ADC0->ULLMEM.CPU_INT.ICLR = (1 << 8);
+    ADC0->ULLMEM.CPU_INT.ICLR = (1 << 8); // clear flag
 }
 
 /*   
