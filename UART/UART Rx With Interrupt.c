@@ -11,10 +11,6 @@ volatile uint8_t receivedData = 0;
 volatile uint8_t rxFlag = 0;
 volatile uint32_t rxCount = 0;
 
-volatile char rxBuffer[32];
-volatile uint8_t rxIndex = 0;
-volatile uint8_t messageReady = 0;
-
 void UART0_Init(void)
 {
     UART0->GPRCM.RSTCTL = (0xB1 << 24) | (1 << 1) | (1 << 0);
