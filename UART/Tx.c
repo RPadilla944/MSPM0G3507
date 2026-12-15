@@ -43,7 +43,7 @@ int main(void)
     UART0->LCRH = (1 << 5) | (1 << 4);  
 
     // Enable FIFO (1 << 17), transmitter (1 << 4) , enable UART (1 << 0)
-    UART0->CTL0 = (1 << 17) | (1 << 4) | (1 << 3) | (1 << 0); 
+    UART0->CTL0 = (1 << 17) | (1 << 4) | (1 << 0); 
 
     while (1)
     {     
