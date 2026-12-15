@@ -25,7 +25,7 @@ void UART0_Init(void)
     UART0->CLKDIV = 0;
 
     UART0->IBRD = 17;
-    UART0->FBRD = 23;
+    UART0->FBRD = 24;
 
     UART0->LCRH = (1 << 5) | (1 << 4);
 
