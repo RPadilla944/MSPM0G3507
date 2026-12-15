@@ -27,7 +27,7 @@ void UART0_Init(void)
 
     // Baud rate configuration 115200
     UART0->IBRD = 17;
-    UART0->FBRD = 23;
+    UART0->FBRD = 24;
 
     // 8-bit, no parity, 1 stop bit
     UART0->LCRH = (1 << 5) | (1 << 4);
