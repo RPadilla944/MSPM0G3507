@@ -37,7 +37,7 @@ int main(void)
 
     // Baud rate configuration 115200
     UART0->IBRD = 17;       // Integer part of baud rate divisor
-    UART0->FBRD = 23;       // Fractional part of baud rate divisor
+    UART0->FBRD = 24;       // Fractional part of baud rate divisor
 
     // Configure 8 data bits, no parity, 1 stop bit
     UART0->LCRH = (1 << 5) | (1 << 4);  
